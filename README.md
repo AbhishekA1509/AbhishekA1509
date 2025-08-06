@@ -9,9 +9,3 @@
 - Have previously worked with C++, Python, Django, Next.js, Express.js, Node.js, Prisma, PostgreSQL, Jest, Sequelize.
 
 <hr/>
-
-### Some stats about me
-
-<div>
-    <img align="left" src="https://github-readme-stats.vercel.app/api?username=AbhishekA1509&count_private=true&show_icons=true&theme=radical" />
-</div>
