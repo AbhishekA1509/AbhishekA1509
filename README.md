@@ -7,5 +7,3 @@
 - Currently working with React, TypeScript, Node, JavaScript, HTML, CSS.
 - Previously with Mckinsey & Company as a Software Engineering Intern.
 - Have previously worked with C++, Python, Django, Next.js, Express.js, Node.js, Prisma, PostgreSQL, Jest, Sequelize.
-
-<hr/>
